@@ -400,42 +400,6 @@
     },
     "-1003821578039": {
       "days": {
-        "2026-10-21": {
-          "473842493": {
-            "score": 27,
-            "name": "meser",
-            "username": "realmeser"
-          },
-          "463045227": {
-            "score": 28,
-            "name": "setefed",
-            "username": "setefed"
-          }
-        },
-        "2026-10-22": {
-          "473842493": {
-            "score": 37,
-            "name": "meser",
-            "username": "realmeser"
-          },
-          "463045227": {
-            "score": 45,
-            "name": "setefed",
-            "username": "setefed"
-          }
-        },
-        "2026-10-24": {
-          "473842493": {
-            "score": 37,
-            "name": "meser",
-            "username": "realmeser"
-          },
-          "463045227": {
-            "score": 26,
-            "name": "setefed",
-            "username": "setefed"
-          }
-        },
         "2026-10-25": {
           "463045227": {
             "score": 96,
@@ -530,6 +494,13 @@
             "score": 72,
             "name": "meser",
             "username": "realmeser"
+          }
+        },
+        "2026-11-29": {
+          "463045227": {
+            "score": 4,
+            "name": "setefed",
+            "username": "setefed"
           }
         }
       },
