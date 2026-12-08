@@ -59,23 +59,6 @@
     },
     "-5264403141": {
       "days": {
-        "2026-11-02": {
-          "522892896": {
-            "score": 42,
-            "name": "AmirotkZ",
-            "username": "Amirotkaz"
-          },
-          "463088601": {
-            "score": 44,
-            "name": "Илья",
-            "username": "iluxa2286"
-          },
-          "463045227": {
-            "score": 46,
-            "name": "setefed",
-            "username": "setefed"
-          }
-        },
         "2026-11-05": {
           "463088601": {
             "score": 44,
@@ -464,6 +447,13 @@
             "score": 4,
             "name": "AmirotkZ",
             "username": "Amirotkaz"
+          }
+        },
+        "2026-12-08": {
+          "463045227": {
+            "score": 71,
+            "name": "setefed",
+            "username": "setefed"
           }
         }
       },
